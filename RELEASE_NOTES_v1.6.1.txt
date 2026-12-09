@@ -1,0 +1,9 @@
+NCE Lead Tracker v1.6.1 — Geographic route correction
+
+- Today’s Route now displays only eligible Unvisited/Gatekeeper prospects in the selected geographic block.
+- Scheduled follow-ups and appointments, including overdue items, remain in their dedicated tabs.
+- Newly created prospects are shown first only when they belong to the selected block.
+- Switching blocks changes the route view, not prospect data.
+- Local IndexedDB autosave, offline PWA and backup/export code are preserved.
+
+Before deployment, export a field backup and keep the previous ZIP. After publishing, test with a copy of your database and confirm offline reload and backup exports.
